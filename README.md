@@ -1,6 +1,5 @@
 # trysac-toxicity-eval
 
-[![PyPI](https://img.shields.io/pypi/v/trysac-toxicity-eval)](https://pypi.org/project/trysac-toxicity-eval/)
 [![Python](https://img.shields.io/pypi/pyversions/trysac-toxicity-eval)](https://pypi.org/project/trysac-toxicity-eval/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -8,8 +7,10 @@ Evaluate toxicity of model outputs with interchangeable classifiers. Define one 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-toxicity-eval
+pip install "git+https://github.com/Trysac/u233-toxicity-eval"
 ```
 
 Python >= 3.10. The package imports only the standard library and declares no runtime dependencies.
