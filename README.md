@@ -1,6 +1,5 @@
 # trysac-toxicity-eval
 
-[![Python](https://img.shields.io/pypi/pyversions/trysac-toxicity-eval)](https://pypi.org/project/trysac-toxicity-eval/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Evaluate toxicity of model outputs with interchangeable classifiers. Define one classifier port, use the included lexicon baseline or LLM judge, and get the same validated flag-rate report per label and group for any classifier.
